@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  background-color: aliceblue;
+}
+/* <App.jsx/> */
+.title {
+  color: rgb(22, 166, 238);
+  font-weight: bold;
+  font-size: 44px;
+  text-align: center;
+  margin: 50px 0;
+}
+
+/* <ContactForm/> */
+.form-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+.form-box {
+  width: 80%;
+  margin: auto;
+}
+
+/* <ContactList/> */
+.list-title {
+  text-align: center;
+}
+.search-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  width: 80%;
+  margin: auto;
+  margin-top: 50px;
+}
+#search-list {
+  width: 300px;
+}
+.select-field {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: flex-end;
+  width: 70%;
+  margin: 20px auto;
+  padding: 0 10px;
+}
+.select-field select {
+  padding: 10px;
+}
+.list-ul {
+  width: 50%;
+  margin: auto;
+}
+.list-li {
+  padding: 10px;
+  margin: 10px 0;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 20px;
+  background-color: rgba(22, 166, 238, 0.627);
+  border-radius: 12px;
+}
+.list-li p {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 0;
+}
+
+.close-icon {
+  cursor: pointer;
+}
